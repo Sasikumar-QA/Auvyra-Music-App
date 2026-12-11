@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #f6f2e8;
+  background: #050605;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --canvas: #050605;
+  --panel: #050605;
+  --panel-soft: #0e0f0b;
+  --panel-raised: #171811;
+  --border: rgba(222, 183, 77, 0.15);
+  --border-strong: rgba(222, 183, 77, 0.27);
+  --text: #f6f2e8;
+  --text-muted: #c1baa8;
+  --text-dim: #96907d;
+  --accent: #b98d22;
+  --accent-bright: #e1ba4c;
+  --accent-dark: #6d5113;
+  --accent-violet: #a899eb;
+  --accent-teal: #78c8b7;
+  --accent-rose: #d88da0;
+  --gold-glow: rgba(205, 157, 36, 0.16);
+  --sans: 'DM Sans', 'Segoe UI', sans-serif;
+  --heading: 'Manrope', 'Segoe UI', sans-serif;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 340px;
+  min-height: 100%;
+  background: var(--canvas);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 340px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 77% 3%, rgba(157, 119, 32, 0.045), transparent 34rem),
+    radial-gradient(ellipse at 56% 23%, rgba(111, 92, 176, 0.022), transparent 32rem),
+    radial-gradient(ellipse at 93% 66%, rgba(67, 133, 120, 0.016), transparent 30rem),
+    linear-gradient(135deg, #050605 0%, #070806 52%, #040504 100%);
+  color: var(--text);
+}
+
+body,
+button,
+input {
+  font-family: var(--sans);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--accent-bright);
+  outline-offset: 3px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::selection {
+  color: #19160e;
+  background: var(--accent-bright);
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060706;
+}
+
+::-webkit-scrollbar-thumb {
+  border: 2px solid #060706;
+  border-radius: 9px;
+  background: #63501e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
